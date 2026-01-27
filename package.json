@@ -1,0 +1,68 @@
+{
+  "name": "openchat-cli",
+  "version": "1.0.1",
+  "description": "A CLI chat application supporting multiple LLM providers",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "openchat": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.tsx",
+    "start": "node dist/index.js",
+    "watch": "tsc -w",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "chat",
+    "llm",
+    "ai",
+    "openai",
+    "claude",
+    "gemini",
+    "ollama"
+  ],
+  "author": "zachary",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zachary/openchat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zachary/openchat/issues"
+  },
+  "homepage": "https://github.com/zachary/openchat#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.71.2",
+    "@google/generative-ai": "^0.2.0",
+    "chalk": "^4.1.2",
+    "cli-highlight": "^2.1.11",
+    "commander": "^11.1.0",
+    "date-fns": "^3.0.0",
+    "ink": "^5.2.1",
+    "ink-select-input": "^6.2.0",
+    "ink-spinner": "^5.0.0",
+    "ink-text-input": "^6.0.0",
+    "ollama": "^0.5.0",
+    "openai": "^6.16.0",
+    "react": "^18.2.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.0",
+    "@types/uuid": "^9.0.7",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
