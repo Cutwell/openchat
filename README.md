@@ -1,4 +1,13 @@
-# OpenChat CLI
+```
+ _______  _______  _______  __    _    _______  __   __  _______  _______ 
+|       ||       ||       ||  |  | |  |       ||  | |  ||   _   ||       |
+|   _   ||    _  ||    ___||   |_| |  |       ||  |_|  ||  |_|  ||_     _|
+|  | |  ||   |_| ||   |___ |       |  |       ||       ||       |  |   |  
+|  |_|  ||    ___||    ___||  _    |  |      _||       ||       |  |   |  
+|       ||   |    |   |___ | | |   |  |     |_ |   _   ||   _   |  |   |  
+|_______||___|    |_______||_|  |__|  |_______||__| |__||__| |__|  |___|
+```
+
 
 A beautiful terminal-based chat application supporting multiple LLM providers, built with TypeScript, React, and Ink. Features the Catppuccin Mocha color scheme.
 
